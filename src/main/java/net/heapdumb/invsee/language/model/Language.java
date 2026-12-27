@@ -12,6 +12,10 @@ public enum Language {
         this.code = code;
     }
 
+    public String getCode() {
+        return code;
+    }
+
     public static Language fromCode(String code) {
         for (Language language : values()) {
             if (language.code.equalsIgnoreCase(code)) return language;

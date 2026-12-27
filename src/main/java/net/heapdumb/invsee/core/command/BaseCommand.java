@@ -23,7 +23,8 @@ public abstract class BaseCommand implements CommandExecutor {
         if (!(sender instanceof Player player)) return true;
 
         if (!player.hasPermission(getPermission())) {
-            return languageService.send(player, args);
+            languageService.send(player, "command.no-permission");
+            return true;
         }
 
         return onCommand(player, args);

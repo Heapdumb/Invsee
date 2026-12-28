@@ -3,9 +3,18 @@
 
 command:
   no-permission: '&7Dazu hast du keine Rechte!'
-  usage: '&7Benutzung: &6/invsee <Spieler>'
   player-offline: '&6{player}&7 ist nicht online!'
+
+ecsee-command:
+  usage: '&7Benutzung: &6/ecsee <Spieler>'
+  opened-enderchest: '&7Du hast die Enderchest von &6{player} &7geöffnet.'
+
+ecsee-menu:
+  title: '&Enderchest von {player}'
+
+invsee-command:
+  usage: '&7Benutzung: &6/invsee <Spieler>'
   opened-inventory: '&7Du hast das Inventar von &6{player} &7geöffnet.'
 
-menu:
+invsee-menu:
   title: '&8Inventar von {player}'

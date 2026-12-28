@@ -1,6 +1,7 @@
 package net.heapdumb.invsee.bootstrap.registry;
 
 import net.heapdumb.invsee.dependency.ServerContext;
+import net.heapdumb.invsee.invsee.command.EnderchestCommand;
 import net.heapdumb.invsee.invsee.command.InvseeCommand;
 import org.bukkit.command.CommandExecutor;
 import org.bukkit.command.PluginCommand;
@@ -19,6 +20,7 @@ public class CommandRegistry {
 
     public void register() {
         register("invsee", new InvseeCommand(serverContext.getLanguageService(), serverContext.getInvseeService()), null);
+        register("ecsee", new EnderchestCommand(serverContext.getLanguageService(), serverContext.getEnderchestService()), null);
     }
 
     private void register(String name, CommandExecutor executor, TabCompleter completer) {

@@ -19,7 +19,7 @@ public class InvseeCommand extends BaseCommand {
     public boolean onCommand(Player player, String[] args) {
 
         if (args.length == 0) {
-            languageService.send(player, "command.usage");
+            languageService.send(player, "invsee-command.usage");
             return true;
         }
 
@@ -35,6 +35,6 @@ public class InvseeCommand extends BaseCommand {
 
     @Override
     public String getPermission() {
-        return "invsee.command";
+        return "invsee.command.invsee";
     }
 }

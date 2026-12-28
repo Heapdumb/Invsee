@@ -4,3 +4,7 @@ version: '${version}'
 main: net.heapdumb.invsee.Invsee
 api-version: '1.21.11'
 load: POSTWORLD
+
+commands:
+  invsee:
+    description: Command to see inside other players inventories.

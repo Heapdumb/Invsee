@@ -4,6 +4,7 @@
 command:
   no-permission: '&7Dazu hast du keine Rechte!'
   player-offline: '&6{player}&7 ist nicht online!'
+  opened-inventory: '&7Du hast das Inventar von &6{player} &7geöffnet.'
 
 menu:
   title: '&8Inventar von {player}'

@@ -3,19 +3,27 @@ package net.heapdumb.invsee.invsee.command;
 import net.heapdumb.invsee.core.command.BaseCommand;
 import net.heapdumb.invsee.invsee.service.InvseeService;
 import net.heapdumb.invsee.language.service.LanguageService;
+import org.bukkit.Bukkit;
 import org.bukkit.entity.Player;
 
 public class InvseeCommand extends BaseCommand {
 
     private final InvseeService invseeService;
 
-    protected InvseeCommand(LanguageService languageService, InvseeService invseeService) {
+    public InvseeCommand(LanguageService languageService, InvseeService invseeService) {
         super(languageService);
         this.invseeService = invseeService;
     }
 
     @Override
     public boolean onCommand(Player player, String[] args) {
+
+        Player target = Bukkit.getPlayer(args[0]);
+
+        if (target != null) return invseeService.openInventory(player, target);
+
+        languageService.send(player, "command.player-offline");
+
         return true;
     }
 

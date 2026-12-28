@@ -10,7 +10,7 @@ ecsee-command:
   opened-enderchest: '&7Du hast die Enderchest von &6{player} &7geöffnet.'
 
 ecsee-menu:
-  title: '&Enderchest von {player}'
+  title: '&8Enderchest von {player}'
 
 invsee-command:
   usage: '&7Benutzung: &6/invsee <Spieler>'

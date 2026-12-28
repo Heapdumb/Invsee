@@ -6,8 +6,8 @@ command:
   player-offline: '&6{player}&7 is not online!'
 
 ecsee-command:
-  usage: '&7Usage: &6/enderchest <player>'
-  opened-inventory: '&7You opened the enderchest of &6{player}.'
+  usage: '&7Usage: &6/ecsee <player>'
+  opened-enderchest: '&7You opened the enderchest of &6{player}.'
 
 ecsee-menu:
   title: '&8Enderchest of {player}'

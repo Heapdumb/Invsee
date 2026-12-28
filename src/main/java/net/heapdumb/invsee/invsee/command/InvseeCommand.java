@@ -18,13 +18,19 @@ public class InvseeCommand extends BaseCommand {
     @Override
     public boolean onCommand(Player player, String[] args) {
 
-        Player target = Bukkit.getPlayer(args[0]);
+        if (args.length == 0) {
+            languageService.send(player, "command.usage");
+            return true;
+        }
 
-        if (target != null) return invseeService.openInventory(player, target);
+        Player target = Bukkit.getPlayerExact(args[0]);
 
-        languageService.send(player, "command.player-offline");
+        if (target == null) {
+            languageService.send(player, "command.player-offline", "player", args[0]);
+            return true;
+        }
 
-        return true;
+        return invseeService.openInventory(player, target);
     }
 
     @Override

@@ -3,6 +3,7 @@
 
 command:
   no-permission: '&7You are not allowed to do that!'
+  usage: '&7Usage: &6/invsee <player>'
   player-offline: '&6{player}&7 is not online!'
   opened-inventory: '&7You opened the inventory of &6{player}.'
 

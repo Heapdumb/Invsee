@@ -1,5 +1,6 @@
 package net.heapdumb.invsee.bootstrap.initializer;
 
+import net.heapdumb.invsee.bootstrap.registry.CommandRegistry;
 import net.heapdumb.invsee.core.util.Log;
 import net.heapdumb.invsee.dependency.ServerContext;
 import org.bukkit.Bukkit;
@@ -18,6 +19,7 @@ public class ServerInitializer {
         javaPlugin.saveDefaultConfig();
 
         serverContext = new ServerContext(javaPlugin);
+        new CommandRegistry(javaPlugin, serverContext).register();
 
         Log.info("[Invsee] The plugin has been started successfully!");
     }

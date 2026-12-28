@@ -6,7 +6,7 @@
 
     <groupId>net.heapdumb</groupId>
     <artifactId>invsee</artifactId>
-    <version>0.1.0</version>
+    <version>0.1.0-alpha1</version>
     <packaging>jar</packaging>
 
     <name>invsee</name>
@@ -30,14 +30,26 @@
             </plugin>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
-                <artifactId>maven-shade-plugin</artifactId>
-                <version>3.5.3</version>
+                <artifactId>maven-clean-plugin</artifactId>
+                <version>3.4.0</version>
                 <executions>
                     <execution>
+                        <id>delete-original</id>
                         <phase>package</phase>
                         <goals>
-                            <goal>shade</goal>
+                            <goal>clean</goal>
                         </goals>
+                        <configuration>
+                            <excludeDefaultDirectories>true</excludeDefaultDirectories>
+                            <filesets>
+                                <fileset>
+                                    <directory>${project.build.directory}</directory>
+                                    <includes>
+                                        <include>original-*.jar</include>
+                                    </includes>
+                                </fileset>
+                            </filesets>
+                        </configuration>
                     </execution>
                 </executions>
             </plugin>

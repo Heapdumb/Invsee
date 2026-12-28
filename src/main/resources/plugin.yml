@@ -8,3 +8,5 @@ load: POSTWORLD
 commands:
   invsee:
     description: Command to see inside other players inventories.
+  ecsee:
+    description: Command to see inside other players enderchests.

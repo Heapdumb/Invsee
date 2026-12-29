@@ -21,7 +21,7 @@ public class EnderchestCommand extends BaseCommand {
     public boolean onCommand(Player player, String[] args) {
 
         if (args.length == 0) {
-            languageService.send(player, "ecsee-command.usage");
+            languageService.send(player, "command.ecsee.usage");
             return true;
         }
 

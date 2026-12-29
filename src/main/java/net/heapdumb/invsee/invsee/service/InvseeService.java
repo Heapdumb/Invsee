@@ -17,7 +17,7 @@ public class InvseeService {
 
         player.openInventory(targetInventory);
 
-        languageService.send(player, "invsee-command.opened-inventory", "player", target.getName());
+        languageService.send(player, "command.invsee.opened-inventory", "player", target.getName());
         return true;
     }
 

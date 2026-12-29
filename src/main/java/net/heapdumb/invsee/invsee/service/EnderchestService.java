@@ -16,7 +16,7 @@ public class EnderchestService {
         Inventory enderchest = target.getEnderChest();
 
         player.openInventory(enderchest);
-        languageService.send(player, "ecsee-command.opened-enderchest", "player", target.getName());
+        languageService.send(player, "command.ecsee.opened-enderchest", "player", target.getName());
 
         return true;
     }
